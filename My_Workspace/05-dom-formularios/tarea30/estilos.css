@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #8c9d9e; /* o el color que quieras */
+}
+
+
+
+#listaTareas li {
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+    justify-content: space-between; /* Esto empuja la X a la derecha */
+    background-color: white;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 4px;
+}
+#mensaje {
+    font-weight: bold;
+}
+
+
+
+.completada {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.borrar {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    cursor: pointer;
+    margin-left: 20px; /* separa la X del texto */
+}

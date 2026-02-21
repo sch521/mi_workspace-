@@ -1,0 +1,96 @@
+function calculadora (num1,num2,operacion){ // recibe los parametros
+    let resultado; //la variable para el resultado
+
+ switch (operacion) {
+    case "+": // si es suma da el resultado y termina con el break
+      resultado = num1 + num2;
+      break;
+
+    case "-":
+        resultado = num1 - num2;
+        break;
+
+    case "*":
+        resultado = num1 * num2;
+        break;
+
+    case "/":
+       if (num2 === 0) { // Verifica si num2 es igual a 0.
+        return "Error: división entre cero"; //Si es cero, devuelve inmediatamente el mensaje de error.
+      }
+      resultado = num1 / num2;  //Si no es cero, realiza la división.
+      break;
+    default:
+      return "Operación no válida"; //Si operacion no coincide con ningún caso (+,-,*,/), devuelve error.
+  }
+
+  return resultado; // Devuelve el resultado calculado (solo se ejecuta si no hubo error previo).
+  
+}
+// Ejemplos de uso
+console.log(calculadora(10, 5, "+")); // 15
+console.log(calculadora(10, 0, "/")); // "Error: división entre cero"
+
+
+
+function tablaMultiplicar(numero) {
+  console.log("Tabla de multiplicar del " + numero); 
+//Inicialización: let i = 1 (empieza en 1)
+//Condición: i <= 10 (continúa mientras i sea menor o igual a 10)
+//Incremento: i++ (suma 1 a i en cada iteración)
+
+  for (let i = 1; i <= 10; i++) {
+    console.log(numero + " x " + i + " = " + (numero * i));
+  }
+}
+
+// Ejemplo de uso
+tablaMultiplicar(7);
+
+
+
+function cuentaAtras(numero) {
+  if (numero <= 0 || !Number.isInteger(numero)) {  //Verifica que numero sea mayor que 0 y entero.
+                                                    //Si falla la validación, muestra error y termina la función.
+    console.log("El número debe ser un entero mayor que 0");
+    return;
+  }
+
+  let i = numero; //inicializa con el valor pasado ejemplo el 5
+  
+  while (i >= 0) { //Condición: i >= 0 (continúa mientras i sea mayor o igual a 0)
+                    //Imprime: el valor actual de i
+                //Decrementa: i-- (resta 1 a i)
+    console.log(i);
+    i--;
+  }
+}
+
+// Ejemplo de uso
+cuentaAtras(5);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

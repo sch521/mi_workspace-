@@ -1,0 +1,1 @@
+console.log("hola de nuevo esta vez desde un fichero JS");

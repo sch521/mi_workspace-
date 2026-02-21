@@ -1,0 +1,14 @@
+.mensaje {
+  font-size: 1.2em;
+}
+
+/* Estados visuales */
+.ok {
+  color: green;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Gimnasio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Formulario de Inscripción al Gimnasio</h1>
+
+    <form id="formGym">
+
+        <label>Nombre:</label> 
+        <input type="text" id="nombre"> <br>
+
+        <label>Edad:</label> 
+        <input type="number" id="edad"> <br>
+
+        <label>Email:</label>
+        <input type="email" id="email"><br>
+
+        <label>Teléfono:</label>
+        <input type="text" id="telefono"><br>
+
+        <label>Peso (kg):</label>
+        <input type="number" id="peso"><br>
+
+        <label>Altura (cm):</label>
+        <input type="number" id="altura"><br>
+
+        <label>Objetivo:</label>
+        <select id="objetivo">
+            <option value="Tonificar">Tonificar</option>
+            <option value="Perder peso">Perder peso</option>
+            <option value="Ganar masa muscular">Ganar masa muscular</option>
+        </select>
+
+        <label>Plan:</label>
+        <select id="plan"><br>
+            <option value="Básico">Básico</option>
+            <option value="Premium">Premium</option>
+            <option value="VIP">VIP</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="acepta">
+            Acepto las normas del gimnasio
+        </label>
+
+    </form>
+
+    <!-- BOTONES FUERA DEL FORMULARIO -->
+    <div class="botones">
+        <button id="enviar">Enviar</button>
+        <button id="limpiar">Limpiar</button>
+        <button id="calcular">Calcular IMC</button>
+    </div>
+
+    <p id="resultadoIMC"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
